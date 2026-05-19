@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p *)",
+      "Bash(find * -type f *)",
+      "Bash(python3 tools/inspect_page.py *)",
+      "Bash(python3 tools/run_tests.py *)",
+      "Bash(python3 tools/generate_report.py *)",
+      "Bash(python3 -m playwright install chromium)",
+      "Bash(pip3 install *)",
+      "Bash(python3 --version)",
+      "Bash(python3 -c *)"
+    ]
+  }
+}
